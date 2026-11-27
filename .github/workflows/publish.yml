@@ -29,7 +29,7 @@ jobs:
           llama_cpp_matrix='{
             "rocm": ["10.0"],
             "arch": ["amd64"],
-            "llama_cpp": ["v0.8.0", "v0.9.0", "v1.0.0"]
+            "llama_cpp": ["v0.8.0", "v0.9.0", "v1.0.0", "v1.1.0"]
           }'
           echo "llama_cpp_download_matrix=$(jq -c . <<< "$llama_cpp_matrix")" >> "$GITHUB_OUTPUT"
           echo "llama_cpp_build_matrix=$(jq -c --argjson gfx "$gfx" '. + {gfx: $gfx}' <<< "$llama_cpp_matrix")" >> "$GITHUB_OUTPUT"
